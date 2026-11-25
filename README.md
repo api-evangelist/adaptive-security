@@ -66,19 +66,21 @@
 
 Adaptive Security is the human security platform for the AI era, defending organizations against AI-powered social engineering — deepfakes, voice cloning, phishing, smishing and vishing — through interactive security awareness training, hyperrealistic multi-channel attack simulations, cloud email security, and AI governance. Founded by Brian Long and Andrew Jones and backed by Andreessen Horowitz (a16z) and the OpenAI Startup Fund, Adaptive protects 1,000+ enterprise customers including PayPal, Figma, Ramp, Plaid and the NHL. The Adaptive API is a read-only REST reporting interface (v2) that gives programmatic access to users, groups, training campaigns, phishing campaigns and simulations, and audit logs for compliance reporting, progress monitoring, and BI/HRIS/SIEM data integration.
 
-**Areas:** Company · Security · Cybersecurity · Security Awareness Training · Phishing Simulation · Deepfake Defense · AI Governance · Social Engineering · Reporting · Compliance
+**Areas:** Company · Security · Cybersecurity · Security Awareness Training · Phishing Simulation · Deepfake Defense · AI Governance · Social-Engineering · Reporting · Compliance
 
 ## Adaptive Security on APIs.io
 
 Everything profiled for Adaptive Security is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/adaptive-security/](https://apis.io/providers/adaptive-security/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (7)
 
 - [Adaptive Security Audit Logs API](https://apis.io/apis/adaptive-security/adaptive-security-audit-logs-api/) — <span style="background-color: #ff9500; color: white; padding: 2px 6px; border-radius: 3px; font-size: 10px; font-weight: bold; text-transform: uppercase;…
 - [Adaptive Security Groups API](https://apis.io/apis/adaptive-security/adaptive-security-groups-api/) — <span style="background-color: #ff9500; color: white; padding: 2px 6px; border-radius: 3px; font-size: 10px; font-weight: bold; text-transform: uppercase;…
 - [Adaptive Security Phishing API](https://apis.io/apis/adaptive-security/adaptive-security-phishing-api/) — <span style="background-color: #ff9500; color: white; padding: 2px 6px; border-radius: 3px; font-size: 10px; font-weight: bold; text-transform: uppercase;…
 - [Adaptive Security Training API](https://apis.io/apis/adaptive-security/adaptive-security-training-api/) — <span style="background-color: #ff9500; color: white; padding: 2px 6px; border-radius: 3px; font-size: 10px; font-weight: bold; text-transform: uppercase;…
 - [Adaptive Security Users API](https://apis.io/apis/adaptive-security/adaptive-security-users-api/) — <span style="background-color: #ff9500; color: white; padding: 2px 6px; border-radius: 3px; font-size: 10px; font-weight: bold; text-transform: uppercase;…
+- [Adaptive Security Email Security API](https://apis.io/apis/adaptive-security/adaptive-security-email-security-api/) — Email Security detections and company-configured email security rules
+- [Adaptive Security Webhooks API](https://apis.io/apis/adaptive-security/adaptive-security-webhooks-api/) — Adaptive can push events to your systems as they happen — a user fails a phishing simulation, completes a training, falls overdue — so you can drive SIEM…
 
 ### Published properties
 
@@ -118,6 +120,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Adaptive Security Openapi Overlay](https://apis.io/overlays/adaptive-security/adaptive-security-openapi-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Adaptive Security API Rules](https://apis.io/rules/adaptive-security/adaptive-security-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -137,6 +145,12 @@ Published plans, tiers and prices.
 Published request limits.
 
 - [Adaptive Security Rate Limits](https://apis.io/rate-limits/adaptive-security/adaptive-security-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Adaptive Security Finops](https://apis.io/finops/adaptive-security/adaptive-security-finops/)
 
 ## Where to find this API
 
@@ -158,27 +172,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 44.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.9** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 60.4 |
-| Contract governance | 4.5 |
-| Operational transparency | 34.2 |
+| Contract quality | 63.1 |
+| Contract governance | 18.2 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 20.8 |
-| Access clarity | 53.9 |
+| Access clarity | 68.1 |
 
-**Agent readiness 40.8** — agent-native
+**Agent readiness 36.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | na |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | na |
+| Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
@@ -187,15 +201,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | na |
+| Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/adaptive-security/](https://apis.io/providers/adaptive-security/).
 
