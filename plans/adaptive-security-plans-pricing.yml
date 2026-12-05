@@ -1,0 +1,52 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://www.adaptivesecurity.com/pricing
+sources:
+- https://www.adaptivesecurity.com/pricing
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T161713
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: negotiated
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: false
+note: No numeric price is published on the pricing page; Page states Adaptive is priced per seat but shows
+  no numeric prices; SMB requires email for a quote, Enterprise is custom pricing/contact sales.
+plan_count: 2
+plans:
+- name: SMBs
+  price_text: Get pricing
+  period: none
+  unit: per seat
+- name: Enterprise
+  price_text: Custom pricing
+  period: none
+  unit: per seat
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models: []
+  units:
+  - seat
+  plans:
+  - name: SMBs
+    access: other
+    model: unstated
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - none
+  - name: Enterprise
+    access: other
+    model: unstated
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - none
